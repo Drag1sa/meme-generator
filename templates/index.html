@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <title>Meme Generator</title>
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/water.css@2/out/light.min.css">
+</head>
+<body>
+    <h1>Meme Generator</h1>
+
+    <form method="post" enctype="multipart/form-data">
+        <p>
+            <label for="image">Slika</label>
+            <input id="image" name="image" type="file" accept="image/*" required>
+        </p>
+        <p>
+            <label for="top_text">Zgornje besedilo</label>
+            <input id="top_text" name="top_text" type="text">
+        </p>
+        <p>
+            <label for="bottom_text">Spodnje besedilo</label>
+            <input id="bottom_text" name="bottom_text" type="text">
+        </p>
+        <button type="submit">Ustvari meme</button>
+    </form>
+</body>
+</html>
